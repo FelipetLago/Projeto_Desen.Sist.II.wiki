@@ -1,0 +1,1 @@
+Cursando Sistemas de Informação pela Universidade Presbiteriana Mackenzie.
