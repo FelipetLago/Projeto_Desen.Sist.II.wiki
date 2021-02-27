@@ -1,0 +1,1 @@
+Cursando Bacharelado em Sistemas de Informação na Universidade Presbiteriana Mackenzie.
