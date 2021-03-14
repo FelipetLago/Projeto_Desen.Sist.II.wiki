@@ -19,3 +19,5 @@ A finalidade da Gameaway é permitir maior circulação de jogos usados no merca
 ## Objetivos
 O objetivo da Gameaway é tornar viável e seguro o  processo de compra e venda de jogos usados para nossos clientes, de modo que o máximo de jogadores possam ter acesso a produtos mais baratos, em um ambiente online que cuidará do processo de pagamento, recebimento e entrega.  
 
+## Diagrama de Atividades
+[Diagrama de Atividades Gameaway](https://drive.google.com/file/d/1b-Dg7nEc2ovz2ReYPkNvzSHj95I28CI2/view?usp=drive_web)
