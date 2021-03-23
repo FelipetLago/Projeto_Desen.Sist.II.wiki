@@ -1,5 +1,0 @@
-## TIA: 32040547
-
-Estudante de Sistemas de Informação na Universidade Presbiteriana Mackenzie e Analista de Processos na Accenture, me dedico ao estudo e melhoria contínua dos meus conhecimentos sobre Gestão Ágil de Projetos, Scrum, Lean, ITIL, ITSM, entre outros dos principais frameworks e metodologias presentes no mercado atual, com intuito de me especializar nos mesmos.
-
-Atuando diretamente há mais de um ano com alguns dos maiores clientes da plataforma Servicenow na América Latina, já geri projetos de Upgrades de Instância e Liderei o time de Incidents e Requisições. Atualmente, me encontro na área de Processos da Accenture, onde estou ampliando meus conhecimentos e trabalhando em projetos focados no entendimento e criação de fluxos de processos de TI, para promover a criação de estruturas aderentes ao fluxo de trabalho, dos clientes da Accenture
