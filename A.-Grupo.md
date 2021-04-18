@@ -1,5 +1,5 @@
+## Componentes do Grupo:<br>
+* 32010443 - Felipe Takao Lago
+* 32091613 - Gabriel Andrade Almeida
+* 32040547 - João Paulo Mendes Senatore
 
-Componentes do Grupo:<br>
-Felipe Takao - 32010443<br>
-Gabriel Andrade - 32091613<br>
-João Senatore - 32040547<br>
