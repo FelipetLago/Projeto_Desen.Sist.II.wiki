@@ -1,2 +1,2 @@
-
+# Finalidade do Projeto
 A finalidade da Gameaway é permitir maior circulação de jogos usados no mercado, visto que há poucas maneiras seguras e simplificadas de se vender e comprar jogos usados, porém há uma grande demanda de consumo por produtos mais baratos, que poderia ser captada justamente por meio do incentivo a revenda de games, entre os próprios consumidores finais destes produtos.
