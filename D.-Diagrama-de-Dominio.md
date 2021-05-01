@@ -1,1 +1,1 @@
-![Cópia de Diagrma de Classes - Gameaway](https://user-images.githubusercontent.com/64552267/115888756-aa238100-a429-11eb-9b35-65c6045dc7ee.png)
+![Cópia de Diagrma de Classes - Gameaway (1)](https://user-images.githubusercontent.com/64552267/116797763-d1c8b800-aabf-11eb-89da-6c50203d1dfc.png)
