@@ -1,3 +1,4 @@
+# Justificativa
 
 No mercado de jogos digitais, existe uma problemática relacionada a venda de jogos usados, visto que os jogadores muitas vezes adquirem um novo jogo, e ao fim do ciclo de uso do produto, mesmo tendo interesse, não conseguem revendê-lo com segurança e comodidade.
 
