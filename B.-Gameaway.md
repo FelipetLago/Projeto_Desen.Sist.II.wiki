@@ -11,3 +11,6 @@ A Gameaway será uma loja digital que tem o intuito de operar como uma PaaS (Pla
 
 # Finalidade do Projeto
 A finalidade da Gameaway é permitir maior circulação de jogos usados no mercado, visto que há poucas maneiras seguras e simplificadas de se vender e comprar jogos usados, porém há uma grande demanda de consumo por produtos mais baratos, que poderia ser captada justamente por meio do incentivo a revenda de games, entre os próprios consumidores finais destes produtos.
+
+# Video Explicativo
+[Clique aqui ](https://www.youtube.com/watch?v=3JIRfe3v9ek) para visualizar o video explicativo do projeto.
