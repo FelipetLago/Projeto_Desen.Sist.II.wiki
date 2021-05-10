@@ -4,7 +4,6 @@
 ***
 ![Diagrama de Sequencias - Cadastrar Vendedor (2)](https://user-images.githubusercontent.com/63924505/117594570-b9d2e300-b114-11eb-9914-5e54c02a9e62.png)
 ***
-![Diagrama de Sequencias - Cancelar Compra](https://user-images.githubusercontent.com/63924505/117594446-6791c200-b114-11eb-8981-3b4973b0a4ae.png)
 ![Cancelar a Compra - Diagram de Sequencia - GRASP](https://user-images.githubusercontent.com/63924505/117606546-7dad7b80-b130-11eb-97c8-00245be59000.png)
 ***
 ![Diagrama de Sequencias - Cadastrar Produto](https://user-images.githubusercontent.com/63924505/117594308-3a451400-b114-11eb-9a36-a7d5d6428ae2.png)
