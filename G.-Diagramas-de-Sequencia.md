@@ -1,4 +1,4 @@
-## Diagrama de Sequencias - GRASP
+## Diagramas de Sequencias - GRASP
 
 ![Diagrama de Sequencias - Cadastrar Usuario](https://user-images.githubusercontent.com/63924505/117594332-4cbf4d80-b114-11eb-88d7-75c5059331f8.png)
 ![Diagrama de Sequencias - Cadastrar Vendedor (2)](https://user-images.githubusercontent.com/63924505/117594570-b9d2e300-b114-11eb-9914-5e54c02a9e62.png)
@@ -11,7 +11,7 @@
 ![Diagrama_de_sequencia_-_Retorna_produto_2](https://user-images.githubusercontent.com/63924505/117594250-171a6480-b114-11eb-93af-c7c46bed8e8c.png)
 
 
-## Diagrama de Sequencias 
+## Diagramas de Sequencias 
 ![CADASTRO PRODUTO V5](https://user-images.githubusercontent.com/63924505/116798147-228de000-aac3-11eb-97a3-a46c2b51fd21.png)
 ***
 ![CADASTRO USUARIO V3](https://user-images.githubusercontent.com/63924505/116795801-e439f600-aaad-11eb-9294-fed4eb714946.png)
