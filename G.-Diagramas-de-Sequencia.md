@@ -8,6 +8,8 @@
 ***
 ![Diagrama de Sequencias - Cadastrar Produto](https://user-images.githubusercontent.com/63924505/117594308-3a451400-b114-11eb-9a36-a7d5d6428ae2.png)
 ***
+![Cópia de Diagrama de sequência de sistemas](https://user-images.githubusercontent.com/63924505/117594976-d885a980-b115-11eb-82ea-98e030405440.png)
+***
 ![Diagrama_de_sequencia_-_Retorna_produto](https://user-images.githubusercontent.com/63924505/117594245-15e93780-b114-11eb-8910-4e3528274e40.png)
 ***
 ![Diagrama_de_sequencia_-_Envia_Status_de_Pagamento_1](https://user-images.githubusercontent.com/63924505/117594248-1681ce00-b114-11eb-8481-13ce5ee0bc5b.png)
@@ -18,8 +20,6 @@
 
 
 ## Diagramas de Sequencias 
-![Cópia de Diagrama de sequência de sistemas](https://user-images.githubusercontent.com/63924505/117594976-d885a980-b115-11eb-82ea-98e030405440.png)
-***
 ![CADASTRO PRODUTO V5](https://user-images.githubusercontent.com/63924505/116798147-228de000-aac3-11eb-97a3-a46c2b51fd21.png)
 ***
 ![CADASTRO USUARIO V3](https://user-images.githubusercontent.com/63924505/116795801-e439f600-aaad-11eb-9294-fed4eb714946.png)
