@@ -6,7 +6,6 @@
 ***
 ![Cancelar a Compra - Diagram de Sequencia - GRASP](https://user-images.githubusercontent.com/63924505/117606546-7dad7b80-b130-11eb-97c8-00245be59000.png)
 ***
-![Diagrama de Sequencias - Cadastrar Produto](https://user-images.githubusercontent.com/63924505/117594308-3a451400-b114-11eb-9a36-a7d5d6428ae2.png)
 ![Cadastrar Produto - Diagram de Sequencia - GRASP](https://user-images.githubusercontent.com/63924505/117606543-7d14e500-b130-11eb-815e-afbc856ef598.png)
 ***
 ![Cópia de Diagrama de sequência de sistemas](https://user-images.githubusercontent.com/63924505/117594976-d885a980-b115-11eb-82ea-98e030405440.png)
