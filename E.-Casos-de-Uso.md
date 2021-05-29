@@ -1,2 +1,2 @@
 ## Caso de Uso
-![CASOS DE USO - GAMEAWAY](https://user-images.githubusercontent.com/63924505/116797508-e788ae00-aabc-11eb-99b1-906a8c033740.png)
+![Diagrama de Casos de uso v2](https://user-images.githubusercontent.com/64552267/120077653-d6ae6680-c081-11eb-902f-72754140ab6c.png)
