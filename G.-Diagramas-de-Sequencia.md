@@ -1,13 +1,15 @@
 ## Diagramas de Sequencias - GRASP
 
-![Diagrama de Sequencias - Cadastrar Usuario](https://user-images.githubusercontent.com/63924505/117594332-4cbf4d80-b114-11eb-88d7-75c5059331f8.png)
+![CADASTRAR USUÁRIO](https://user-images.githubusercontent.com/63924505/120055321-bd6ad300-c00b-11eb-943d-4b794c0f3252.jpg)
 ***
-![Diagrama de Sequencias - Cadastrar Vendedor (2)](https://user-images.githubusercontent.com/63924505/117594570-b9d2e300-b114-11eb-9914-5e54c02a9e62.png)
+![CADASTRAR VENDEDOR](https://user-images.githubusercontent.com/63924505/120055315-bb087900-c00b-11eb-905f-5020a123082a.jpg)
 ***
-![Cancelar a Compra - Diagram de Sequencia - GRASP](https://user-images.githubusercontent.com/63924505/117606546-7dad7b80-b130-11eb-97c8-00245be59000.png)
+![CADASTRAR PRODUTO](https://user-images.githubusercontent.com/63924505/120055317-bc39a600-c00b-11eb-811a-34c68ba1ac26.jpg)
 ***
-![Cadastrar Produto - Diagram de Sequencia - GRASP](https://user-images.githubusercontent.com/63924505/117606543-7d14e500-b130-11eb-815e-afbc856ef598.png)
+![CANCELAR COMPRA](https://user-images.githubusercontent.com/63924505/120055318-bc39a600-c00b-11eb-8a9c-9109d9486fcd.jpg)
+
 ***
+
 ![Cópia de Diagrama de sequência de sistemas](https://user-images.githubusercontent.com/63924505/117594976-d885a980-b115-11eb-82ea-98e030405440.png)
 ***
 ![Diagrama_de_sequencia_-_Retorna_produto](https://user-images.githubusercontent.com/63924505/117594245-15e93780-b114-11eb-8910-4e3528274e40.png)
