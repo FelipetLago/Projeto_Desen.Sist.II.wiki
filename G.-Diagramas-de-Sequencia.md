@@ -7,6 +7,11 @@
 ![CADASTRAR PRODUTO](https://user-images.githubusercontent.com/63924505/120055317-bc39a600-c00b-11eb-811a-34c68ba1ac26.jpg)
 ***
 ![CANCELAR COMPRA](https://user-images.githubusercontent.com/63924505/120055318-bc39a600-c00b-11eb-8a9c-9109d9486fcd.jpg)
+***
+
+![Enviar Pedido](https://user-images.githubusercontent.com/63924505/120118310-47c84980-c168-11eb-81b0-167d4532adfb.jpg)
+***
+![Realizar compra](https://user-images.githubusercontent.com/63924505/120118313-48f97680-c168-11eb-9f84-24dc3398b4eb.jpg)
 
 ***
 
